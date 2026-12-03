@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -23,7 +24,7 @@
     <h2>1. Verantwortlich</h2>
     <p><span class="ph">[Firma / Name, Anschrift, E-Mail]</span></p>
     <h2>2. Kurz gesagt</h2>
-    <p>Kein Tracking, keine Werbung, kein Verkauf von Daten. Dein Standortverlauf und deine Tages-Statistik bleiben auf deinem iPhone. Nur wenn du „Standort mit Freunden teilen“ einschaltest, geht deine aktuelle Position an deine bestätigten Freunde.</p>
+    <p>Kein Tracking, keine Werbung, kein Verkauf von Daten. Dein Standortverlauf und deine Tages-Statistik bleiben auf deinem iPhone. Nur wenn du „Standort mit Freunden teilen“ einschaltest, geht deine aktuelle Position an deine bestätigten Freunde. Mit Konto meldet die App außerdem anonym, wie lange du an einem Lift gewartet hast (siehe 6c).</p>
     <h2>3. Standort</h2>
     <p>Für Tempo, Lifterkennung und Karte, während einer Fahrt auch im Hintergrund. Die Auswertung läuft auf dem Gerät. Der Zugriff lässt sich in den iOS-Einstellungen jederzeit entziehen.</p>
     <p>Grundlage: Einwilligung (Art. 6 Abs. 1 a DSGVO) und Vertrag (Art. 6 Abs. 1 b DSGVO).</p>
@@ -40,14 +41,17 @@
     <p>Statistik: Wenn du es nicht ausschaltest, sehen deine Freunde eine Zusammenfassung deines Tages (Pistenkilometer, Höhenmeter, Höchstgeschwindigkeit, Liftfahrten) und deine Saisonwerte – nicht deine Spur.</p>
     <p>Benachrichtigungen: Anfragen werden in der App und während einer Fahrt als Mitteilung auf dem Gerät angezeigt. <span class="ph">[Falls Push aktiviert wird: Gerätekennung (Push-Token) wird gespeichert; Empfänger ist Apple (Apple Push Notification Service).]</span></p>
     <p>Dienstleister: Supabase (siehe 5). Grundlage: Einwilligung (Art. 6 Abs. 1 a DSGVO), jederzeit widerrufbar über die Schalter bzw. die Freigabe pro Person.</p>
+    <p>Funk (Sprachnachrichten): Nur wenn du den Sprechknopf gedrückt hältst, nimmt die App über das Mikrofon auf (höchstens 30 Sekunden). Die Aufnahme wird mit Absender, Empfängern, Zeitpunkt und Länge bei Supabase gespeichert. Empfänger sind nur Freunde, die dir ihren Standort erlaubt haben und denen du deinen erlaubt hast, und die sich gerade im Skigebiet befinden – entweder alle davon oder die eine Person, die du auswählst. Nur du und diese Empfänger können die Aufnahme abrufen. Aufnahmen und Angaben werden nach 24 Stunden gelöscht, mit dem Konto sofort. Eingehende Nachrichten werden auf deinem Gerät abgespielt (abschaltbar) und nicht weiter ausgewertet. Grundlage: Einwilligung (Art. 6 Abs. 1 a DSGVO).</p>
     <h2>6b. Tages-Statistik</h2>
     <p>Pistenkilometer, Höhenmeter, Geschwindigkeiten, Liftfahrten und deine Spur werden nur auf dem Gerät gespeichert und lassen sich in der App löschen.</p>
+    <h2>6c. Wartezeiten an Liften (nur mit Konto)</h2>
+    <p>Die App misst auf dem Gerät, wie lange du an der Talstation eines Lifts wartest (von der Ankunft im Umkreis von etwa 40 Metern bis zum Start der Liftfahrt). Liegt die Wartezeit zwischen 0 und 40 Minuten, sendet sie nur diese Angaben: Kennung des Skigebiets, Kennung des Lifts (aus OpenStreetMap), Wartezeit in Minuten. Gespeichert wird dazu ein auf 5 Minuten gerundeter Zeitpunkt, aber keine Nutzer-ID, kein Name, keine Position und keine Spur. Die Anmeldung dient nur dazu, Missbrauch zu begrenzen: Der Server zählt Meldungen pro Stunde unter einem Prüfwert (Hash), der stündlich wechselt und nach zwei Stunden gelöscht wird. Andere SkiBeat-Pro-Nutzer sehen auf der Karte nur den Median aller Meldungen eines Lifts aus den letzten 30 Minuten, und das erst ab drei Meldungen. Messungen werden nach zwei Tagen gelöscht. Dienstleister: Supabase (siehe 5). Grundlage: berechtigtes Interesse an einer Wartezeit-Schätzung für alle Nutzer (Art. 6 Abs. 1 f DSGVO). Ohne Konto oder nach dem Abmelden sendet die App nichts. <span class="ph">[Prüfen: ob zusätzlich ein Schalter in den Einstellungen nötig ist.]</span></p>
     <h2>7. Karten und Liftdaten</h2>
     <p>Beim Anzeigen oder Speichern der Karte lädt die App Kacheln von OpenFreeMap, Höhenkacheln von Amazon Web Services und zur Aktualisierung Liftdaten von Overpass-Servern (OpenStreetMap). Für Wetter und Schnee fragt die App bei Open-Meteo die Koordinaten des Skigebiets ab (nicht deine eigene Position). Diese Anbieter erhalten deine IP-Adresse und den angefragten Kartenausschnitt, der auf deinen ungefähren Aufenthaltsort schließen lässt. Grundlage: Vertrag. <span class="ph">[Standorte und Drittlandübermittlung prüfen]</span></p>
     <h2>8. Musik</h2>
     <p>Apple Music und Spotify werden nur genutzt, wenn du sie verbindest. Titel und Wiedergabestatus werden nur auf dem Gerät angezeigt. Es gelten die Datenschutzregeln dieser Anbieter.</p>
     <h2>9. Abo</h2>
-    <p>Die Zahlung läuft über Apple. Wir sehen keine Zahlungsdaten. Die App prüft auf dem Gerät, ob ein Abo aktiv ist.</p>
+    <p>Die Zahlung läuft über Apple. Wir sehen keine Zahlungsdaten. Die App prüft auf dem Gerät, ob ein Abo für SkiBeat Pro aktiv ist.</p>
     <h2>10. Protokoll</h2>
     <p>Das Testprotokoll (Tempo, Lautstärke, Status) bleibt im Arbeitsspeicher und verlässt das Gerät nur, wenn du es selbst teilst.</p>
     <h2>11. Deine Rechte</h2>
